@@ -4,6 +4,12 @@
 Window.show
 
 which       = Camera.ids.first
+
+if which.nil?
+  Log.error 'No camera was found!'
+  return nil
+end
+
 camera      = Camera.open(which)
 output_path = 'SavefileCamera.bmp'
 
@@ -25,3 +31,5 @@ while true
   camera.update
   Renderer.draw
 end
+
+camera.close

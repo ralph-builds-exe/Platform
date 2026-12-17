@@ -44,6 +44,8 @@ while true
   Renderer.draw
 end
 
+recorder.close
+
 # Reference for the wav file format specification:
 # https://docs.fileformat.com/audio/wav/
 
