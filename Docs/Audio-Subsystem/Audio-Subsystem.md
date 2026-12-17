@@ -7,7 +7,7 @@ The Audio Subsystem defines the following classes and modules:
 + Modules
     + [`Mixer`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Audio-Subsystem/MixerModule.md)
 - Classes
-    + [`AudioRecorder`]()
+    + [`AudioRecorder`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Audio-Subsystem/AudioRecorderClass.md)
     + [`Sound`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Audio-Subsystem/SoundClass.md)
     + [`Location`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Audio-Subsystem/LocationClass.md)
 
