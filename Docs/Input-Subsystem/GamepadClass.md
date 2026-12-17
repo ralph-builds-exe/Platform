@@ -31,32 +31,32 @@ Represents Gamepad Devices
 
 ### Class Methods
 
-+ [`Gamepad.ids`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition)
-+ [`Gamepad.name`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-1)
-+ [`Gamepad.add_mapping`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-2)
-+ [`Gamepad.reload_mappings`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-3)
-+ [`Gamepad.open`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-4)
++ [`Gamepad.ids`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition)
++ [`Gamepad.name`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-1)
++ [`Gamepad.add_mapping`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-2)
++ [`Gamepad.reload_mappings`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-3)
++ [`Gamepad.open`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-4)
 
 ### Instance Methods
 
-+ [`gamepad.close`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-5)
-+ [`gamepad.closed?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-5)
-+ [`gamepad.name`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-1)
-+ [`gamepad.rumble`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-6)
-+ [`gamepad.rumble?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-6)
-+ [`gamepad.rumble_triggers`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-7)
-+ [`gamepad.rumble_triggers?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-7)
-+ [`gamepad.led`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-8)
-+ [`gamepad.led?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-8)
-+ [`gamepad.power_state`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-9)
-+ [`gamepad.percentage`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-10)
-+ [`gamepad.connection_state`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-11)
-+ [`gamepad.connected?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-11)
-+ [`gamepad.guid`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-12)
++ [`gamepad.close`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-5)
++ [`gamepad.closed?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-5)
++ [`gamepad.name`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-1)
++ [`gamepad.rumble`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-6)
++ [`gamepad.rumble?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-6)
++ [`gamepad.rumble_triggers`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-7)
++ [`gamepad.rumble_triggers?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-7)
++ [`gamepad.led`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-8)
++ [`gamepad.led?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-8)
++ [`gamepad.power_state`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-9)
++ [`gamepad.percentage`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-10)
++ [`gamepad.connection_state`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-11)
++ [`gamepad.connected?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-11)
++ [`gamepad.guid`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-12)
 
 ### Properties
 
-+ [`gamepad.mapping`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/Class.md#definition-13)
++ [`gamepad.mapping`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/GamepadClass.md#definition-13)
 
 ---
 
