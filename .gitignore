@@ -123,3 +123,4 @@ Tests/General/cmd
 Tests/Environments/Test.so
 Tests/Environments/Test.zip
 Tests/Graphics/Renderer_Savefile.bmp
+Examples/RecorderOutput.wav
