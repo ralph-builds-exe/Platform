@@ -13,8 +13,8 @@ This `Input` module handles Keyboard, Mouse and Gamepad events. It will automati
 + [`Input.update`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition)
 + [`Input.quit?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-1)
 + [`Input.press?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-2)
-+ [`Input.trigger?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-3)
-+ [`Input.repeat?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-4)
++ [`Input.trigger?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-2)
++ [`Input.repeat?`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/InputModule.md#definition-2)
 
 ---
 
