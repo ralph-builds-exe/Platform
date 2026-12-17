@@ -18,7 +18,7 @@ This `Input` module handles Keyboard, Mouse and Gamepad events. It will automati
 
 ---
 
-### Description
+### Definition
 
 ```ruby
 Input.update
@@ -32,7 +32,7 @@ Advances the state of the input manager. As a general rule, this should be sent 
 
 ---
 
-### Description
+### Definition
 
 ```ruby
 Input.quit?
@@ -56,7 +56,7 @@ end
 
 ---
 
-### Description
+### Definition
 
 ```ruby
 Input.press?   button
