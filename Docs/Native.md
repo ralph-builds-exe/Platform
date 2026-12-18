@@ -6,7 +6,7 @@ The Native API is entirely in header files and depends on **SDL3**, **SDL3_mixer
 
 ### Entry and Exit Points
 
-You can set things up however you like, I recommend looking at how the The Native API is used in the *TTFont* demo
+You can set things up however you like, I recommend looking at how The Native API is used in the *TTFont* demo
 project: [TTFont Demo]()
 
 When `load_native` is used to load a native extension, it looks for two functions: `NativeEntryPoint` and
