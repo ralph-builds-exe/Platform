@@ -81,7 +81,7 @@ be removed, so it wouldn't make sense for The Platform API to be just another mr
 mrbgem ecosystem.
 
 The Platform API does more than just wrap the underlying *C* APIs in Ruby it abstracts them in a particular way to meet
-the goals of the Game project in general. I could give you a laundry list of goals but, the goals can be summed up with
+the goals of The Platform project in general. I could give you a laundry list of goals but, the goals can be summed up with
 one statement, to *reduce cognitive load*. As a matter of fact, that desire has influanced the entire design of The
 Platform interpreter. Typically developers make direct wrappers over low-level libraries, in such a wrapper you may see
 something like this: `SDL_Init()` in C may become `SDL.init` in Ruby. Another pattern that such wrappers follow,
@@ -105,11 +105,11 @@ take advantage of a low-level environment. In life there is no such thing as a o
 and I won't pretend like there is, use the best tool for the job!
 
 The desired level of abstraction for The Platform API as it relates to SDL3 is to take advantage of all reasonable parts of
-SDL3. I've left out some parts from SDL3 because they either didn't align with the goals of the Game project or
+SDL3. I've left out some parts from SDL3 because they either didn't align with the goals of The Platform project or
 because I determined them to be too low-level to be properly represented in Ruby. Below are some of those parts of SDL3
 that I left out and why:
 
-#### Doesn't Match Game's goals:
+#### Doesn't Match The Platform's goals:
 + Application Entry Point
 + Surfaces
 + Multithreading
@@ -180,8 +180,8 @@ Everything listed above can be implemented using the Natvie Extension API to bui
 at runtime using `load_native`. For instance an art creation program can shut off the Graphics Subsystem, and implement
 their own surface based renderer as a Native Extension, and use surfaces for drawing and pixel manipulation!
 
-Everything chosen for the technical stack is chosen because they are all cross-platform so the whole of the Game
-platform can be targeted to run on different systems. This reduces cognitive load, because this effectively implements
+Everything chosen for the technical stack is chosen because they are all cross-platform so the whole of The Platform
+can be targeted to run on different systems. This reduces cognitive load, because this effectively implements
 "write once, run anyware." A high-level developer shouldn't need to think about the details of the underlying system
 unless it's absolutely necessary. What you effectively get are game/programs written as scripts that can run not, only
 on the system they were written on, but also systems that may not even exist yet! All this while preserving its reduction
