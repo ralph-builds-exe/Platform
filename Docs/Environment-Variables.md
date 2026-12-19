@@ -3,7 +3,7 @@
 ### What are Environment Variables?
 Environment Variables are a facility of Linux Systems to set data for programs to use. In the case of The Platform these
 Environment Variables are used to setup conditions for the program, such as _"run without window or any graphics"_
-`PLATFORM_NO_WINDOW`, or _"Open, and read all files from an abstract filesystem:"_ `PLATFORM_PHYSFS_ARCHIVE`.
+`PLATFORM_NO_GRAPHICS`, or _"Open, and read all files from an abstract filesystem:"_ `PLATFORM_PHYSFS_ARCHIVE`.
 
 ### How to set an Environment Variables
 
@@ -17,11 +17,11 @@ PLATFORM_START_PATH="Launch.mrb" platform
 ```
 
 ```sh
-PLATFORM_NO_WINDOW=true platform
+PLATFORM_NO_GRAPHICS=true platform
 ```
 
 ```sh
-PLATFORM_NO_EVENTS=true platform
+PLATFORM_NO_INPUTS_NAME=true platform
 ```
 
 ```sh
