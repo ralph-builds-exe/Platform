@@ -21,7 +21,7 @@ PLATFORM_NO_GRAPHICS=true platform
 ```
 
 ```sh
-PLATFORM_NO_INPUTS_NAME=true platform
+PLATFORM_NO_INPUTS=true platform
 ```
 
 ```sh
