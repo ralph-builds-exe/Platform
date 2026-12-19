@@ -186,12 +186,14 @@ is vsync'd. This can be used even if the `Window` is hidden.
 ### Definition
 
 ```ruby
-%w(MAJOR MINOR).constants_defined?
+%w(MAJOR MINOR).constants_defined? :within => Kernel
 ```
 
 The `Enumerable` module has been extended to support testing values in batch. The `constants_defined?` method
 in all classes that include `Enumerable`(`Array`, `Hash`, etc.) It returns `true` if all of the constants
 evaluate as `true`. If `false` an exception is raised and an error message it set.
+
+The keyword argument `:within` tells `constants_defined?` which object to test against. It's `nil` by default.
 
 ### Return
 `true`
@@ -199,12 +201,14 @@ evaluate as `true`. If `false` an exception is raised and an error message it se
 ---
 
 ```ruby
-%w(absolute_path open_url).methods_defined?
+%w(absolute_path open_url).methods_defined? :within => Kernel
 ```
 
 The `Enumerable` module has been extended to support testing values in batch. The `methods_defined?` method
 in all classes that include `Enumerable`(`Array`, `Hash`, etc.) It returns `true` if all of the methods
 evaluate as `true`. If `false` an exception is raised and an error message it set.
+
+The keyword argument `:within` tells `methods_defined?` which object to test against. It's `nil` by default.
 
 ### Return
 `true`
